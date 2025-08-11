@@ -1,0 +1,516 @@
+.admin_panel{
+    margin-top: 100px;
+}
+.admin_panel h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.admin_tabs{
+    justify-content: space-evenly;
+    margin-bottom: 30px;
+}
+.admin_tabs button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    
+}
+.admin_tabs button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0px 0px rgba(0, 0, 0, 0.5);
+}
+
+.admin_content {
+    padding: 0 20px;
+}
+
+.products_form {
+    display: none;
+}
+
+.products_form.active {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.products_form > form {
+    width: 400px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    height: fit-content;
+    order: 2;
+}
+
+.products_list {
+    flex: 1;
+    min-width: 300px;
+    order: 1;
+}
+
+.product_table {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.product_item {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: calc(50% - 15px);
+    margin: 0;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    min-width: 280px;
+}
+
+
+.products_form form h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.products_form input,
+.products_form select,
+.products_form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.products_form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.products_form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.name_price_btn .d-flex{
+    justify-content: space-between;
+}
+.name_price_btn button{
+    margin-top: 10px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 16px;
+
+}
+
+
+
+
+/* Стили для модального окна редактирования */
+.edit_modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.modal_content {
+    background-color: white;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal_content h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #007068;
+    font-size: 24px;
+}
+
+
+
+.modal_content label {
+    font-weight: 500;
+    color: #333;
+    
+}
+
+.modal_content input,
+.modal_content textarea,
+.modal_content select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #3f7000;
+    background-color: #fff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.modal_content input:focus,
+.modal_content textarea:focus,
+.modal_content select:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 112, 104, 0.2);
+}
+
+.modal_content textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 32px;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    line-height: 1;
+}
+
+.close:hover {
+    color: #007068;
+}
+
+.modal_content .submit_button {
+    margin-top: 10px;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+
+
+/* Адаптивные стили для модального окна */
+@media (max-width: 768px) {
+    .modal_content {
+        padding: 20px;
+        margin: 10px;
+        width: 95%;
+    }
+    
+    .modal_content h2 {
+        font-size: 20px;
+    }
+    
+    .modal_content input,
+    .modal_content textarea,
+    .modal_content select {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+.category_filter {
+    margin-bottom: 20px;
+    text-align: right;
+    padding: 0 10px;
+}
+
+.category_filter select {
+    padding: 8px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    min-width: 200px;
+}
+
+.category_filter select:hover {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.submit_button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+.submit_button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0px 0px rgba(0, 0, 0, 0.5);
+}
+
+/* Адаптивные стили */
+@media (max-width: 1200px) {
+    .products_form.active {
+        flex-direction: column;
+    }
+
+    .products_form > form {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+        order: 1;
+    }
+
+    .products_list {
+        order: 2;
+    }
+
+    .users_form.active {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .users_stats {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin_panel {
+        margin-top: 70px;
+    }
+
+    .admin_content {
+        padding: 0 10px;
+    }
+
+    .admin_tabs button {
+        padding: 8px 15px;
+        font-size: 16px;
+    }
+
+    .product_item {
+        width: 100%;
+    }
+
+    .stat_block {
+        width: 100%;
+        max-width: 280px;
+        margin: 10px auto;
+    }
+
+    .user_item {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .user_list_flex {
+        justify-content: center;
+    }
+
+    .products_form input,
+    .products_form select,
+    .products_form textarea {
+        font-size: 14px;
+    }
+
+    .name_price_btn button {
+        font-size: 14px;
+        padding: 4px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin_panel h1 {
+        font-size: 24px;
+    }
+
+    .admin_tabs {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .admin_tabs button {
+        width: 100%;
+    }
+
+    .stat_block h3 {
+        font-size: 20px;
+    }
+
+    .stat_block p {
+        font-size: 20px;
+    }
+
+    .modal_content {
+        padding: 15px;
+    }
+
+    .category_filter select {
+        width: 100%;
+        min-width: unset;
+    }
+}
+
+.users_form{
+    display: none;
+}
+.users_form.active{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.stat_block{
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    width: 280px;
+    margin: 20px 0;
+    height: 100px;
+    text-align: center;
+    background: white;
+}
+.stat_block p{
+    margin: 10px;
+    font-size: 24px;
+    color: #007068;
+    font-weight: bold;
+}
+.stat_block h3{
+    font-size: 24px;
+    color: #007068;
+}
+.user_item{
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    width: 280px;
+    margin: 10px;
+}
+.user_list_flex {
+    flex-wrap: wrap;
+}
+.user_info p{
+    font-size: 16px;
+}
+.delete_form button{
+    background: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+}
+.users_list button{
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.orders_form {
+    display: none;
+    margin-top: 20px;
+}
+
+.orders_form.active {
+    display: block;
+}
+
+.orders_list {
+    margin-top: 20px;
+}
+
+.order_item {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0px 5px rgba(0,0,0,0.5);
+}
+
+.order_info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.order_info p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.order_status {
+    margin-top: 15px;
+}
+
+.order_status select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #000000;
+    width: 200px;
+}
+
+.order_status button {
+    margin-left: 10px;
+    padding: 8px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order_status button:hover {
+    background-color: #45a049;
+}
+
+@media (max-width: 768px) {
+    .order_info {
+        grid-template-columns: 1fr;
+    }
+    
+    .order_status {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .order_status select {
+        width: 100%;
+    }
+    
+    .order_status button {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+.search_orders {
+    margin: 20px 0;
+}
+
+.search_orders input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.no_orders {
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    color: #666;
+    background-color: #f8f8f8;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+

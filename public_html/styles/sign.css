@@ -1,0 +1,71 @@
+.form_rec_content form{
+    width: 500px;
+    height: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px 15px rgba(0, 0, 0, 0.329);
+    margin-top: 70px;
+}
+.form_rec_content form label{
+    margin-left: 10px;
+}
+.form_rec{
+    margin-top: 100px;
+}
+.form_rec_content form input{
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.form_rec_content form h2{
+    text-align: center;
+}
+.form_rec_content form button{
+    display: block;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+.form_rec_content form button:hover{
+    box-shadow: 0 5px 5px 0px rgba(0, 0, 0, 0.7);
+    transition: .5s ease-in-out;
+}
+.form_rec_content form a{
+    display: block;
+    margin: 0 auto;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+.form_rec_content{
+    justify-content: space-around;
+
+}
+
+
+.rec_tovar{
+    background-color: white;    
+    border-radius: 10px;
+    padding: 10px;s
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
+
+.rec_tovar_title{
+    text-align: center;
+}
+
+@media (max-width:750px) {
+    .rec_tovar_content{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+}
